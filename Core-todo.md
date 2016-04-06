@@ -1,7 +1,7 @@
 TODO Core
 * **Configuration**: A class containing the migration configuration. One with the TFS (from the selector) and one with strings
-    * StringConfiguration (Base)
-    * InstanceConfiguration (inherits from StringConfiguration)
+    * MigrationConfig (Base)
+    * StringMigrationConfig(inherits from MigrationConfig)
 * **ServiceLocator**: DI for the core
 * **MigrationManager**: Code which starts a thread with the migration and manages the migration
 * **ChangeTypeHandlers**:  Classes which do action for a certain TFS ChangeType and ItemType (Add, Folder)
